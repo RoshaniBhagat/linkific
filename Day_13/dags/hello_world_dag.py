@@ -1,0 +1,23 @@
+from airflow import DAG
+from airflow.operators.bash import BashOperator
+from datetime import datetime
+
+with DAG(
+    dag_id="hello_world_dag",
+    start_date=datetime(2026, 1, 1),
+    schedule="@daily",
+    catchup=False,
+    tags=["day13"],
+) as dag:
+
+    hello = BashOperator(
+        task_id="say_hello",
+        bash_command="echo 'Hello Airflow!'"
+    )
+
+    goodbye = BashOperator(
+        task_id="say_goodbye",
+        bash_command="echo 'Goodbye Airflow!'"
+    )
+
+    hello >> goodbye
