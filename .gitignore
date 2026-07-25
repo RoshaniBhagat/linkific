@@ -18,3 +18,10 @@ __pycache__/
 # Operating System Files
 .DS_Store
 Thumbs.db
+airflow_env/
+airflow.db
+airflow.cfg
+simple_auth_manager_passwords.json.generated
+logs/
+__pycache__/
+*.pyc
