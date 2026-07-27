@@ -1,0 +1,11 @@
+sale_id,emp_id,product,amount
+1,101,Laptop,850
+2,102,Mouse,50
+3,103,Keyboard,120
+4,101,Monitor,300
+5,104,Laptop,900
+6,106,Printer,250
+7,107,Mouse,80
+8,108,Monitor,280
+9,109,Laptop,950
+10,110,Keyboard,150
