@@ -1,0 +1,6 @@
+Microsoft Power BI Desktop
+PostgreSQL
+Power Query
+DAX
+CSV
+REST API

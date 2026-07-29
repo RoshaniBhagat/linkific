@@ -1,0 +1,12 @@
+Total Sales =
+SUMX(
+    sales,
+    sales[quantity] * RELATED(products[price])
+)
+
+Total Orders =
+COUNT(sales[orderid])
+
+Total Quantity =
+SUM(sales[quantity])
+
