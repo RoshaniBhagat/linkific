@@ -1,0 +1,37 @@
+Year Sales =
+TOTALYTD(
+[Total Sales],
+Calendar[Date]
+)
+
+Previous Year Sales =
+CALCULATE(
+[Total Sales],
+SAMEPERIODLASTYEAR(Calendar[Date])
+)
+
+YOY Growth =
+DIVIDE(
+[Total Sales]-[Previous Year Sales],
+[Previous Year Sales]
+)
+
+Running Total =
+CALCULATE(
+[Total Sales],
+FILTER(
+ALL(Calendar),
+Calendar[Date]<=MAX(Calendar[Date])
+)
+)
+
+Moving Average =
+AVERAGEX(
+DATESINPERIOD(
+Calendar[Date],
+LASTDATE(Calendar[Date]),
+-3,
+MONTH
+),
+[Total Sales]
+)

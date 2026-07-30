@@ -1,0 +1,35 @@
+-- Total Sales
+Total Sales =
+SUMX(
+Sales,
+Sales[Quantity] * RELATED(Products[Price])
+)
+
+-- Total Orders
+Total Orders =
+COUNTROWS(Sales)
+
+-- Average Sales
+Average Sales =
+AVERAGEX(
+Sales,
+Sales[Quantity] * RELATED(Products[Price])
+)
+
+-- Maximum Sale
+Maximum Sale =
+MAXX(
+Sales,
+Sales[Quantity] * RELATED(Products[Price])
+)
+
+-- Minimum Sale
+Minimum Sale =
+MINX(
+Sales,
+Sales[Quantity] * RELATED(Products[Price])
+)
+
+-- Distinct Customers
+Distinct Customers =
+DISTINCTCOUNT(Sales[CustomerID])

@@ -1,0 +1,50 @@
+Electronics Sales =
+CALCULATE(
+[Total Sales],
+Products[Category]="Electronics"
+)
+
+Accessories Sales =
+CALCULATE(
+[Total Sales],
+Products[Category]="Accessories"
+)
+
+Revenue =
+SUMX(
+Sales,
+Sales[Quantity]*RELATED(Products[Price])
+)
+
+Revenue Percentage =
+DIVIDE(
+[Revenue],
+CALCULATE(
+[Revenue],
+ALL(Products)
+)
+)
+
+Category Revenue =
+CALCULATE(
+[Revenue],
+ALLEXCEPT(
+Products,
+Products[Category]
+)
+)
+
+Product Rank =
+RANKX(
+ALL(Products),
+[Revenue]
+)
+
+High Sales =
+CALCULATE(
+[Revenue],
+FILTER(
+Sales,
+Sales[Quantity]>=2
+)
+)
