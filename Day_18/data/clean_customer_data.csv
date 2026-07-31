@@ -1,0 +1,5 @@
+Name,Email,Phone,Date,Valid_Email
+John Doe,john@gmail.com,9876543210,12/01/2025,True
+Alice,alice123@yahoo.com,9876543210,2025-05-10,True
+Bob,bob@hotmail.com,9876543210,10-Jan-2025,True
+Tom,invalidemail.com,123456,32/13/2025,False

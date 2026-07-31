@@ -1,0 +1,9 @@
+2025-06-01 10:22:10 INFO User login successful from 192.168.1.5
+
+2025-06-01 10:25:15 ERROR Failed login from 10.10.10.2
+
+2025-06-01 10:30:20 WARNING Disk usage 92%
+
+2025-06-01 10:35:11 INFO Backup completed
+
+2025-06-01 10:40:12 ERROR Connection timeout
