@@ -1,0 +1,16 @@
+============================================================
+HYPOTHESIS TEST RESULTS
+============================================================
+
+Null Hypothesis (H0):
+Study hours do NOT affect marks.
+
+Alternative Hypothesis (H1):
+Study hours significantly affect marks.
+
+T Statistic : 16.0109
+P Value     : 0.000000
+Effect Size : 2.1801
+
+Decision: Reject the Null Hypothesis
+Conclusion: Study hours significantly affect marks.
