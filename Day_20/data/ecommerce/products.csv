@@ -1,0 +1,21 @@
+product_id,product_name,price,stock
+1,Mouse,34190,83
+2,Headphones,16145,34
+3,Laptop,39589,42
+4,Laptop,46233,25
+5,Headphones,49173,40
+6,Printer,21773,72
+7,Monitor,21260,87
+8,USB Cable,26076,31
+9,Headphones,38896,64
+10,USB Cable,11670,58
+11,USB Cable,13835,63
+12,USB Cable,1963,25
+13,Monitor,6531,88
+14,SSD,48576,57
+15,Keyboard,19259,18
+16,Printer,45780,67
+17,SSD,18347,32
+18,Keyboard,34643,50
+19,Printer,10828,15
+20,Laptop,34208,46
