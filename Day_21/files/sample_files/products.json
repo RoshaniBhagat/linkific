@@ -1,0 +1,22 @@
+[
+    {
+        "product_id":1,
+        "product_name":"Laptop",
+        "price":65000
+    },
+    {
+        "product_id":2,
+        "product_name":"Mouse",
+        "price":800
+    },
+    {
+        "product_id":3,
+        "product_name":"Keyboard",
+        "price":1500
+    },
+    {
+        "product_id":4,
+        "product_name":"Monitor",
+        "price":12000
+    }
+]

@@ -1,0 +1,17 @@
+pandas
+numpy
+requests
+sqlalchemy
+psycopg2-binary
+openpyxl
+xlrd
+pyarrow
+fastparquet
+fastavro
+lxml
+beautifulsoup4
+selenium
+webdriver-manager
+paramiko
+python-dotenv
+loguru
