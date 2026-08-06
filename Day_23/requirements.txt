@@ -1,0 +1,8 @@
+requests
+pandas
+beautifulsoup4
+lxml
+sqlalchemy
+psycopg2-binary
+openpyxl
+tqdm

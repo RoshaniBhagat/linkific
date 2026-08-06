@@ -1,0 +1,6 @@
+| EmpID | Name  | Department | Salary |
+| ----- | ----- | ---------- | ------ |
+| 101   | John  | HR         | 35000  |
+| 102   | Alice | IT         | 50000  |
+| 103   | Bob   | Finance    | 45000  |
+| 104   | David | Marketing  | 42000  |
