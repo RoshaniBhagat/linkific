@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,gender,city,state,country,email
+101,Rahul,Sharma,Male,Bangalore,Karnataka,India,rahul@gmail.com
+102,Priya,Patil,Female,Mumbai,Maharashtra,India,priya@gmail.com
+103,Amit,Kumar,Male,Delhi,Delhi,India,amit@gmail.com
+104,Sneha,Rao,Female,Mysore,Karnataka,India,sneha@gmail.com
+105,Arjun,Naik,Male,Pune,Maharashtra,India,arjun@gmail.com

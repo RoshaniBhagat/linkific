@@ -1,0 +1,6 @@
+product_id,product_name,category,sub_category,brand,price
+201,Laptop,Electronics,Computers,Dell,65000
+202,Mouse,Electronics,Accessories,Logitech,800
+203,Keyboard,Electronics,Accessories,HP,1500
+204,Mobile,Electronics,Phones,Samsung,25000
+205,Headphones,Electronics,Audio,Sony,3000
