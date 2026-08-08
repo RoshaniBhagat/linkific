@@ -1,0 +1,1 @@
+CREATE DATABASE day25_etl;
