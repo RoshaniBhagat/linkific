@@ -1,0 +1,7 @@
+customer_id,name,age,city,purchase_amount,customer_category
+101,Rahul,25,Mangalore,1500.0,Medium Value
+102,Anita,30,Bangalore,2500.0,High Value
+104,Priya,28,Mangalore,3000.0,High Value
+105,Arun,35,Udupi,1800.0,Medium Value
+106,Sneha,27,Bangalore,2200.0,Medium Value
+108,Kiran,42,Udupi,3500.0,High Value

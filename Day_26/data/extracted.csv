@@ -1,0 +1,9 @@
+customer_id,name,age,city,purchase_amount
+101,Rahul,25,Mangalore,1500
+102,Anita,30,Bangalore,2500
+103,Ravi,17,Mysore,1200
+104,Priya,28,Mangalore,3000
+105,Arun,35,Udupi,1800
+106,Sneha,27,Bangalore,2200
+107,John,,Mysore,1400
+108,Kiran,42,Udupi,3500
