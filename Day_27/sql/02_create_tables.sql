@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS customers_test (
+    customer_id INTEGER PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    age INTEGER NOT NULL,
+    city VARCHAR(100),
+    amount NUMERIC(12,2) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
