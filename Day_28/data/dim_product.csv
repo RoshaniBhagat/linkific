@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,unit_price,unit_cost
+1,Laptop Pro 14,Electronics,Laptops,1200,850
+2,Laptop Air 13,Electronics,Laptops,950,650
+3,Office Monitor,Electronics,Monitors,350,220
+4,Tablet X10,Electronics,Tablets,500,320
+5,Wireless Headphones,Electronics,Headphones,120,65
+6,Printer Basic,Office Supplies,Printers,250,160
+7,Premium Paper,Office Supplies,Paper,25,12
+8,Blue Pens Pack,Office Supplies,Pens,15,6
+9,Office Binder,Office Supplies,Binders,20,9
+10,Office Chair,Furniture,Chairs,220,130
+11,Executive Chair,Furniture,Chairs,450,280
+12,Office Desk,Furniture,Desks,500,300
+13,Storage Cabinet,Furniture,Storage,350,210
+14,Conference Table,Furniture,Tables,800,500
+15,Laptop Bag,Accessories,Bags,50,25
+16,Mechanical Keyboard,Accessories,Keyboards,100,55
+17,Wireless Mouse,Accessories,Mice,45,20
+18,USB Cable,Accessories,Cables,15,5
+19,Travel Backpack,Accessories,Bags,80,40
+20,Premium Keyboard,Accessories,Keyboards,150,80

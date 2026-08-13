@@ -1,0 +1,21 @@
+customer_id,customer_name,segment,city,region
+1,Customer 001,Consumer,Bengaluru,South
+2,Customer 002,Corporate,Mangaluru,South
+3,Customer 003,Consumer,Mysuru,South
+4,Customer 004,Small Business,Pune,West
+5,Customer 005,Consumer,Mumbai,West
+6,Customer 006,Corporate,Hyderabad,South
+7,Customer 007,Consumer,Chennai,South
+8,Customer 008,Small Business,Delhi,North
+9,Customer 009,Consumer,Kochi,South
+10,Customer 010,Corporate,Hubballi,South
+11,Customer 011,Consumer,Bengaluru,South
+12,Customer 012,Corporate,Mumbai,West
+13,Customer 013,Consumer,Pune,West
+14,Customer 014,Small Business,Delhi,North
+15,Customer 015,Consumer,Mysuru,South
+16,Customer 016,Corporate,Chennai,South
+17,Customer 017,Consumer,Kochi,South
+18,Customer 018,Small Business,Hyderabad,South
+19,Customer 019,Consumer,Mangaluru,South
+20,Customer 020,Corporate,Pune,West
